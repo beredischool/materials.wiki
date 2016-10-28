@@ -22,3 +22,25 @@ This project contains 4 packages, each of them having a name that says what shou
 - org.redischool.user.rest - will contain only rest configurations (JAX-RS jersey2 related configurations)
 - org.redischool.user.services - will contain only the services
 
+### Create domain models
+
+We have to create the user domain models.
+We should have 3 models with their fields:
+* User
+* Role
+* Address
+A user can have multiple roles and addresses.
+Roles and addresses of an user must be unique.
+In order to proper define the members of an user which contains the roles and addresses we have to choose the right collection type for it.
+In java we have next collections interfaces:
+* java.util.Collection - this enables you to work with groups of objects; it is at the top of the collections
+hierarchy
+* java.util.List - this extends Collection and an instance of List stores an ordered collection of
+elements
+* java.util.Set - this extends Collection to handle sets, which must contain unique elements
+* java.util.SortedSet - this extends Set to handle sorted sets
+* java.util.Map - this maps unique keys to values
+* java.util.SortedMap - this extends Map so that the keys are maintained in an ascending order
+
+Also we have to override equals and hashCode methods from base java class java.lan.Object.
+You have to identify the field that will be used in hashCode and equals methods.
