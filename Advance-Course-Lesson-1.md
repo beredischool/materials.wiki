@@ -46,6 +46,8 @@ elements
 Also we have to override equals and hashCode methods from base java class java.lan.Object.
 You have to identify the field that will be used in hashCode and equals methods.
 
+Obs: All models should be immutable POJO's and they should be instantiated using _Builder pattern_. For that we will use project lombok, in order to write less code. Important is to understand the concept and not to write thousand lines of code. 
+
 ### Create a services which handle CRUD (create, read, update, delete)
 
 Create service classes which handle CRUD operations for each model:
@@ -59,3 +61,4 @@ For each method we should have a test class which test all the methods.
 * [Spring data jpa](http://docs.spring.io/spring-data/jpa/docs/1.10.4.RELEASE/reference/html/)
 * [Spring framework](http://docs.spring.io/spring/docs/current/spring-framework-reference/htmlsingle/)
 * [JPA annotations](http://www.oracle.com/technetwork/middleware/ias/toplink-jpa-annotations-096251.html)
+* [Project lombok](https://projectlombok.org/)
