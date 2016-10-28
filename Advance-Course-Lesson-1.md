@@ -9,4 +9,7 @@
 ![Access GitHub](https://raw.githubusercontent.com/beredischool/materials/master/images/clone-from-github1.png)
 4. From the list of your project select user-service project and click Clone:
 ![Clone project](https://raw.githubusercontent.com/beredischool/materials/master/images/clone-from-github2.png)
+5. From alert window click on Yes button
+6. In the next window check "Use gradle wrapper task configuration" and click Ok:
+![Import project](https://raw.githubusercontent.com/beredischool/materials/master/images/import-project.PNG)
 
