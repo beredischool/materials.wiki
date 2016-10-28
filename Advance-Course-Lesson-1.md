@@ -29,6 +29,7 @@ We should have 3 models with their fields:
 * User
 * Role
 * Address
+
 A user can have multiple roles and addresses.
 Roles and addresses of an user must be unique.
 In order to proper define the members of an user which contains the roles and addresses we have to choose the right collection type for it.
