@@ -19,6 +19,6 @@ This project contains 4 packages, each of them having a name that says what shou
 - org.redischool.user.config - will contains only configuration classes
 - org.redischool.user.model - will contain only the domain model classes
 - org.redischool.user.resources - will containe only http rest resources
-- org.redischool.user.rest - will contain only rest configurations
+- org.redischool.user.rest - will contain only rest configurations (JAX-RS jersey2 related configurations)
 - org.redischool.user.services - will contain only the services
 
