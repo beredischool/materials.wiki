@@ -45,3 +45,17 @@ elements
 
 Also we have to override equals and hashCode methods from base java class java.lan.Object.
 You have to identify the field that will be used in hashCode and equals methods.
+
+### Create a services which handle CRUD (create, read, update, delete)
+
+Create service classes which handle CRUD operations for each model:
+* UserService - save, update, delete, find by id, find by email, find by user name, find all
+* RoleService - find by id, find by name and find all
+* AddressService - save, update, delete, find by id, find by user id, find by city, find by country, find by street name
+
+For each method we should have a test class which test all the methods.
+
+### Materials for lesson 1
+* [Spring data jpa](http://docs.spring.io/spring-data/jpa/docs/1.10.4.RELEASE/reference/html/)
+* [Spring framework](http://docs.spring.io/spring/docs/current/spring-framework-reference/htmlsingle/)
+* [JPA annotations](http://www.oracle.com/technetwork/middleware/ias/toplink-jpa-annotations-096251.html)
