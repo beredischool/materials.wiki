@@ -307,5 +307,5 @@ public class Person {
         // You have to figure out what you have to write here
     }
 ```
-* Open Main class and modify the student instance to use the constructor which receive as input argument name and birthYear and remove the setters invocation and your still should run as before
+* Open Main class and modify the student instance to use the constructor which receive as input argument name and birthYear and remove the setters invocation and your program still should run as before
 
