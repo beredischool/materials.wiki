@@ -62,4 +62,28 @@ the main() method which is a mandatory part of every Java program.
 6. You should see on the console the next test **"Hello REDI School from _your name_"**
 
 # Java Modifiers
+Like other languages, it is possible to modify classes, methods, etc., by using modifiers.
+There are two categories of modifiers:
+* Access Modifiers: default, public, protected, private
+* Non-access Modifiers: static, final, abstract
 
+## Access modifiers
+* Default - The default Java access modifier is declared by not writing any access modifier at all. The default access modifier means that code inside the class itself as well as code inside classes in the same package as this class, can access the class, field, constructor or method which the default access modifier is assigned to
+* Private - If a method or variable is marked as `private` (has the private access modifier assigned to it), then only code inside the same class can access the variable, or call the method. Code inside subclasses cannot access the variable or method, nor can code from any external class. Example of private modifier:
+```
+public class Student {
+    private String name;
+}
+```
+* Protected - The `protected` access modifier provides the same access as the default access modifier, with the addition that subclasses can access protected methods and member variables (fields) of the superclass. This is true even if the subclass is not located in the same package as the superclass. Example of protected modifier:
+```
+public class Person {
+    protected String name;
+}
+
+public class Student extends Person {
+    private String getName() {
+        return this.name;
+    }
+}
+```
