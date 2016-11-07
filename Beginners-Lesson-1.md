@@ -1,6 +1,6 @@
 # Introduction
 This page describe some java basics:
-* [[Syntax|Java Basic Syntax]]
+* [[Syntax|java-basic-syntax]]
 * Modifiers
 * Variables
 * Keywords
