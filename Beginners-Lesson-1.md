@@ -260,9 +260,36 @@ Java supports the following fundamental concepts:
 * Objects
 * Instance
 
-In this chapter, we will look into the concepts - Classes and Objects.
 * Object - Objects have states and behaviors. Example: A dog has states - color,
 name, breed as well as behaviors – wagging the tail, barking, eating. An object is
 an instance of a class.
 * Class - A class can be defined as a template/blueprint that describes the
 behavior/state that the object of its type support.
+
+Because classes and objects where already covered in this chapter we will have a look into constructors.
+
+## Constructors
+
+When discussing about classes, one of the most important sub topic would be constructors.
+Every class has a constructor. If we do not explicitly write a constructor for a class, the
+Java compiler builds a default constructor for that class.
+
+Each time a new object is created, at least one constructor will be invoked. _The main rule_
+_of constructors is that they should have the same name as the class_. A class can have
+more than one constructor.
+
+Following is an example of a constructor:
+```
+public class Person {
+
+    private String name;
+
+    private int birthYear;
+
+    public Person(String name, int birthYear) {
+        this.name = name;
+        this.birthYear = birthYear;
+    }
+.................
+}
+```
