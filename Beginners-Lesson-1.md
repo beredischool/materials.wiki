@@ -293,3 +293,19 @@ public class Person {
 .................
 }
 ```
+
+## Java Objects & Classes Assignment
+
+* Open Student class
+* Create 2 constructors, the default one and a constructor which receive as input argument the name and the age:
+```
+    public Student() {
+
+    }
+
+    public Student(String name, int birthYear) {
+        // You have to figure out what you have to write here
+    }
+```
+* Open Main class and modify the student instance to use the constructor which receive as input argument name and birthYear and remove the setters invocation and your still should run as before
+
