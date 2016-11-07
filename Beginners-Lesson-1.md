@@ -1,8 +1,8 @@
 # Introduction
 This page describe some java basics:
-* [Syntax](# Java Basic Syntax)
-* [Modifiers](# Java Modifiers)
-* [Variables](# Variables)
+* Syntax
+* Modifiers
+* Basic Datatypes
 
 # Java Basic Syntax
 When we consider a Java program, it can be defined as a collection of objects that
@@ -159,3 +159,13 @@ Student student = new Student();
 * Print the name and and the age of the student in the console:
 `System.out.println(student.getName() + " is " + student.getAge() + " years old!");`
 * Right click on Main class and click Run
+
+# Basic Datatypes
+
+Variables are nothing but reserved memory locations to store values. This means that when you create a variable you reserve some space in the memory.
+Based on the data type of a variable, the operating system allocates memory and decides
+what can be stored in the reserved memory. Therefore, by assigning different datatypes
+to variables, you can store integers, decimals, or characters in these variables.
+There are two data types available in Java:
+* Primitive Datatypes
+* Reference/Object Datatypes
