@@ -146,4 +146,11 @@ private int birthYear;
 public class Student extends Person {
 }
 ```
+* In the Student class create a method called **getAge** with modifier public and return type int, which will return the student age (do not forget to import Calendar class: `import java.util.Calendar;`):
+```
+public int getAge() {
+    return Calendar.getInstance().get(Calendar.YEAR) - getBirthYear();
+}
+```
+
 
