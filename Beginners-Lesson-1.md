@@ -101,3 +101,9 @@ public class ClockReader {
     }
 }
 ```
+### Non-access Modifiers
+We will explain for now only the final modifier. The others will come later.
+
+A variable which is declared final is becoming a constant, this means that you cannot assign an other value to it.
+
+Example of final modifier usage: `final String myName = "Joshua"; `
