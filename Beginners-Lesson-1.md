@@ -38,18 +38,25 @@ identifier Helloand hello would have different meaning in Java.
 * Class Names - For all class names the first letter should be in Upper Case.
 If several words are used to form a name of the class, each inner word's first letter
 should be in Upper Case.
-Example: class MyFirstJavaClass
-* Method Names - All method names should start with a Lower Case letter.
+**Example**: class MyFirstJavaClass
+* Method Names - All method names should start with a Lower Case letter and the first word should be a verb.
 If several words are used to form the name of the method, then each inner word's
 first letter should be in Upper Case.
-Example: public void myMethodName()
+**Example**: public void startProcess()
 * Program File Name - Name of the program file should exactly match the class
 name.
 When saving the file, you should save it using the class name (Remember Java is
 case sensitive) and append '.java' to the end of the name (if the file name and the
 class name do not match, your program will not compile).
-Example: Assume 'MyFirstJavaProgram' is the class name. Then the file should
+**Example**: Assume 'MyFirstJavaProgram' is the class name. Then the file should
 be saved as 'MyFirstJavaProgram.java'
 * public static void main(String args[]) - Java program processing starts from
 the main() method which is a mandatory part of every Java program.
 
+## Basic Syntax Assignment
+1. Open redischool-app with Idea (if you don't have it on you PC you can clone it from here: [redischool-app](https://github.com/beredischool/redischool-app))
+2. Open Main.java class which is located in folder src/main/java/org/redischool/app
+3. Declare a variable of type String called myName inside main method: `String myName = "Aurel";`
+4. Print on the console text "Hello REDI School from <your name>". Be aware, you have to concatenate the text **Hello REDI School from** with the text from variable **myName**: `"Hello REDI School from " +  myName`.
+5. Right click on Main class and click Run
+6. You should see on the console the next test **"Hello REDI School from <your name>"**
