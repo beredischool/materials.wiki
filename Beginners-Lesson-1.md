@@ -1,9 +1,8 @@
 # Introduction
 This page describe some java basics:
 * [Syntax](# Java Basic Syntax)
-* Modifiers
-* Variables
-* Keywords
+* [Modifiers](# Java Modifiers)
+* [Variables](# Variables)
 
 # Java Basic Syntax
 When we consider a Java program, it can be defined as a collection of objects that
