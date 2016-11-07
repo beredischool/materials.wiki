@@ -110,18 +110,18 @@ Example of final modifier usage: `final String myName = "Joshua"; `
 
 ## Java Modifiers Assignment
 
-1. In Idea right click on org.redischool.app and select _New -> Package_
+* In Idea right click on org.redischool.app and select _New -> Package_
 ![Create new package](https://raw.githubusercontent.com/beredischool/materials/master/images/create-new-package.png)
-2. In text box write **model** and click **Ok**
-3. Right click on org.redischool.app.model and select _New -> Java Class_
+* In text box write **model** and click **Ok**
+* Right click on org.redischool.app.model and select _New -> Java Class_
 ![Create new class](https://raw.githubusercontent.com/beredischool/materials/master/images/create-new-class.png)
-4. In text box write **Person** and click **Ok**
-5. Open Person class and create one variable of type String called **name** and a variable of type int called **birthYear**, both with modifier private:
+* In text box write **Person** and click **Ok**
+* Open Person class and create one variable of type String called **name** and a variable of type int called **birthYear**, both with modifier private:
 ```
 private String name;
 private int birthYear;
 ```
-6. In person class declare also next methods: **getName**, **setName** and **setBirthYear** with modifier `public` and **getBirthYear** with modifier `protected`:
+* In person class declare also next methods: **getName**, **setName** and **setBirthYear** with modifier `public` and **getBirthYear** with modifier `protected`: 
 ```
     public String getName() {
         return name;
@@ -139,3 +139,11 @@ private int birthYear;
         this.birthYear = birthYear;
     }
 ```
+* Right click on org.redischool.app.model and select _New -> Java Class_
+* In text box write **Student** and click **Ok**
+* Open Student class and add `extends Person` (_extends_ keyword is used for inheritance) between class name and {, like in the below example:
+```
+public class Student extends Person {
+}
+```
+
