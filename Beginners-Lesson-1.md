@@ -87,3 +87,17 @@ public class Student extends Person {
     }
 }
 ```
+* Public - The Java access modifier public means that all code can access the class, field, constructor or method, regardless of where the accessing code is located. The accessing code can be in a different class and different package. Example of public modifier:
+```
+public class Clock {
+    public long time = 0;
+}
+
+public class ClockReader {
+    Clock clock = new Clock();
+
+    public long readClock{
+        return clock.time;
+    }
+}
+```
