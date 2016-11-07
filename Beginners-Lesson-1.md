@@ -57,6 +57,6 @@ the main() method which is a mandatory part of every Java program.
 1. Open redischool-app with Idea (if you don't have it on you PC you can clone it from here: [redischool-app](https://github.com/beredischool/redischool-app))
 2. Open Main.java class which is located in folder src/main/java/org/redischool/app
 3. Declare a variable of type String called myName inside main method: `String myName = "Aurel";`
-4. Print on the console text "Hello REDI School from <your name>". Be aware, you have to concatenate the text **Hello REDI School from** with the text from variable **myName**: `"Hello REDI School from " +  myName`.
+4. Print on the console text "Hello REDI School from <your name>". Be aware, you have to concatenate the text **Hello REDI School from** with the text from variable **myName**: `"Hello REDI School from " +  myName`. To print on the console you have to use method `System.out.println`
 5. Right click on Main class and click Run
 6. You should see on the console the next test **"Hello REDI School from <your name>"**
