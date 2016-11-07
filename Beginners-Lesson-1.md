@@ -159,5 +159,4 @@ Student student = new Student();
 * Set the name and and the year of birth for your student using setName and setBirthYear methods declared in the base class called Person
 * Print the name and and the age of the student in the console:
 `System.out.println(student.getName() + " is " + student.getAge() + " old!");`
-
-
+* Right click on Main class and click Run
