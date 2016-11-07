@@ -3,6 +3,7 @@ This page describe some java basics:
 * Syntax
 * Modifiers
 * Basic Datatypes
+* Objects & Classes 
 
 # Java Basic Syntax
 When we consider a Java program, it can be defined as a collection of objects that
@@ -246,3 +247,22 @@ cannot be changed. For example, Employee, Puppy, etc.
 * A reference variable can be used to refer any object of the declared type or any
 compatible type.
 * Example: Student student = new Student();
+
+# Objects & Classes
+
+Java is an Object-Oriented Language. As a language that has the Object-Oriented feature,
+Java supports the following fundamental concepts:
+* Polymorphism
+* Inheritance
+* Encapsulation
+* Abstraction
+* Classes
+* Objects
+* Instance
+
+In this chapter, we will look into the concepts - Classes and Objects.
+* Object - Objects have states and behaviors. Example: A dog has states - color,
+name, breed as well as behaviors – wagging the tail, barking, eating. An object is
+an instance of a class.
+* Class - A class can be defined as a template/blueprint that describes the
+behavior/state that the object of its type support.
