@@ -152,5 +152,12 @@ public int getAge() {
     return Calendar.getInstance().get(Calendar.YEAR) - getBirthYear();
 }
 ```
+* Open Main class located in package _org.redischool.app_ and in the main method create an object of type Student (if you type first 2 letters of the class name and then press Ctrl + Space idea will autocomplete the object type for you):
+```
+Student student = new Student();
+```
+* Set the name and and the year of birth for your student using setName and setBirthYear methods declared in the base class called Person
+* Print the name and and the age of the student in the console:
+`System.out.println(student.getName() + " is " + student.getAge() + " old!");`
 
 
