@@ -244,3 +244,11 @@ public abstract class Employee
  public abstract double computePay();
 }
 ```
+## Java Objects & Classes Assignment 2
+
+Open project redischool-app.
+
+* In package model create a class called Teacher which extends the Person class
+* Create a package called service
+* In this package create an abstract class called StatsCalculator which will have one abstract method calculateAverageAge which will receive as input argument a list of type person
+* Create 2 concrete implementations of this class: one calle TeachersStatsCalculator and SudentsStatsCalculator.
