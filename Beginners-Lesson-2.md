@@ -6,8 +6,13 @@ Java is an Object-Oriented Language. As a language that has the Object-Oriented 
 Java supports the following fundamental concepts:
 * Polymorphism
 * Inheritance
+* Encapsulation
 * Abstraction
-In this class we will discuss about polymorphism, inheritance and encapsulation.
+* Classes
+* Objects
+* Instance
+
+In this class we will discuss about polymorphism, inheritance and abstraction.
 
 ## Inheritance
 
