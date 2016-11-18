@@ -196,6 +196,6 @@ public class Box<T> {
 
 Open project redischool-app.
 
-* In package service create a generic class called StatsCalculatorIntf<T extends Person> which will have method calculateAverageAge which will receive as input argument a list of type T
+* In package service create a generic interface called ```StatsCalculatorIntf<T extends Person>``` which will have method calculateAverageAge which will receive as input argument a list of type T
 * The abstract class StatsCalculator should implement StatsCalculatorIntf and implement the method calculateAverageAge here.
 * The 2 concrete implementations of this class should only inherit StatsCalculator and specify the concrete type for T. Eg.: ```TeachersStatsCalculator extends StatsCalculator<Teacher>``` 
