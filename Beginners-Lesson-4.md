@@ -18,3 +18,20 @@ store key/value pairs. Although maps are not collections in the proper use of th
 they are fully integrated with collections.
 
 ## The Collection Interfaces
+
+The collections framework defines several interfaces. This section provides an overview of
+each interface:
+
+1. The Collection Interface: This enables you to work with groups of objects; it is at the top of the collections
+hierarchy.
+1. The List Interface: This extends Collection and an instance of List stores an ordered collection of
+elements.
+1. The Set: This extends Collection to handle sets, which must contain unique elements.
+1. The SortedSet: This extends Set to handle sorted sets.
+1. The Map: This maps unique keys to values.
+1. The Map.Entry: This describes an element (a key/value pair) in a map. This is an inner class of
+Map.
+1. The SortedMap: This extends Map so that the keys are maintained in an ascending order.
+1. The Enumeration: This is legacy interface defines the methods by which you can enumerate
+(obtain one at a time) the elements in a collection of objects. This legacy
+interface has been superceded by Iterator.
