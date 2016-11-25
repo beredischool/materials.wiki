@@ -35,3 +35,13 @@ Map.
 1. The Enumeration: This is legacy interface defines the methods by which you can enumerate
 (obtain one at a time) the elements in a collection of objects. This legacy
 interface has been superceded by Iterator.
+
+## The Collection Interface
+
+The Collection interface is the foundation upon which the collections framework is built. It
+declares the core methods that all collections will have. These methods are summarized
+in the following table.
+Because all collections implement Collection, familiarity with its methods is necessary for
+a clear understanding of the framework. Several of these methods can throw
+an **UnsupportedOperationException**.
+
