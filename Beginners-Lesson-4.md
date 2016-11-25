@@ -45,3 +45,69 @@ Because all collections implement Collection, familiarity with its methods is ne
 a clear understanding of the framework. Several of these methods can throw
 an **UnsupportedOperationException**.
 
+Methods with Description:
+
+* boolean add(Object obj): Adds obj to the invoking collection. Returns true if obj was added to the
+collection. Returns false if obj is already a member of the collection, or if the
+collection does not allow duplicates.
+* boolean addAll(Collection c): Adds all the elements of c to the invoking collection. Returns true if the operation
+succeeds (i.e., the elements were added). Otherwise, returns false.
+* void clear( ): Removes all elements from the invoking collection.
+* boolean contains(Object obj): Returns true if obj is an element of the invoking collection. Otherwise, returns
+false.
+* boolean containsAll(Collection c): Returns true if the invoking collection contains all elements of c. Otherwise,
+returns false.
+* boolean equals(Object obj): Returns true if the invoking collection and obj are equal. Otherwise, returns
+false.
+* int hashCode( ): Returns the hash code for the invoking collection.
+* boolean isEmpty( ): Returns true if the invoking collection is empty. Otherwise, returns false.
+* Iterator iterator( ): Returns an iterator for the invoking collection.
+* boolean remove(Object obj): Removes one instance of obj from the invoking collection. Returns true if the
+element was removed. Otherwise, returns false.
+* boolean removeAll(Collection c): Removes all elements of c from the invoking collection. Returns true if the
+collection changed (i.e., elements were removed). Otherwise, returns false.
+* boolean retainAll(Collection c): Removes all elements from the invoking collection except those in c. Returns
+true if the collection changed (i.e., elements were removed). Otherwise,
+returns false.
+* int size( ): Returns the number of elements held in the invoking collection.
+* Object[ ] toArray( ): Returns an array that contains all the elements stored in the invoking
+collection. The array elements are copies of the collection elements.
+* Object[ ] toArray(Object array[ ]): Returns an array containing only those collection elements whose type
+matches that of array
+
+## The List Interface
+
+The List interface extends Collection and declares the behavior of a collection that stores
+a sequence of elements:
+* Elements can be inserted or accessed by their position in the list, using a zerobased
+index.
+* A list may contain duplicate elements.
+* In addition to the methods defined by Collection, List defines some of its own,
+which are summarized in the following table.
+* Several of the list methods will throw an UnsupportedOperationException if the
+collection cannot be modified, and a ClassCastException is generated when one
+object is incompatible with another.
+
+Methods with Description:
+
+* void add(int index, Object obj): Inserts obj into the invoking list at the index passed in the index. Any preexisting
+elements at or beyond the point of insertion are shifted up. Thus,
+no elements are overwritten.
+* boolean addAll(int index, Collection c): Inserts all elements of c into the invoking list at the index passed in the
+index. Any pre-existing elements at or beyond the point of insertion are
+shifted up. Thus, no elements are overwritten. Returns true if the invoking
+list changes and returns false otherwise.
+* Object get(int index): Returns the object stored at the specified index within the invoking
+collection.
+* int indexOf(Object obj): Returns the index of the first instance of obj in the invoking list. If obj is
+not an element of the list, -1 is returned.
+* int lastIndexOf(Object obj): Returns the index of the last instance of obj in the invoking list. If obj is
+not an element of the list, -1 is returned.
+* ListIterator listIterator( ): Returns an iterator to the start of the invoking list.
+* ListIterator listIterator(int index): Returns an iterator to the invoking list that begins at the specified index.
+* Object remove(int index): Removes the element at position index from the invoking list and returns
+the deleted element. The resulting list is compacted. That is, the indexes
+of subsequent elements are decremented by one.
+* Object set(int index, Object obj): Assigns obj to the location specified by index within the invoking list.
+* List subList(int start, int end): Returns a list that includes elements from start to end.1 in the invoking
+list. Elements in the returned list are also referenced by the invoking object.
