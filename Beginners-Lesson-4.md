@@ -172,3 +172,47 @@ returned.
 * int size( ): Returns the number of key/value pairs in the map.
 * Collection values( ): Returns a collection containing the values in the map. This method provides a
 collection-view of the values in the map.
+
+## Java - equals and hashCode methods
+
+### Introduction
+
+The Java super class java.lang.Object has two very important methods defined in it. They are:
+
+* public boolean equals(Object obj)
+* public int hashCode()
+
+These methods prove very important when user classes are confronted with other Java classes, when objects of such classes are added to collections etc.
+
+### equals method
+
+This particular method is used to make equal comparison between two objects. There are two types of comparisons in Java. One is using “==” operator and another is “equals()”. More specifically the “.equals()” refers to equivalence relations. So in broad sense you say that two objects are equivalent they satisfy the “equals()” condition.
+
+equals() is used in most collections to determine if a collection contains a given element.
+
+The equals() method is also used when removing elements. 
+
+### hashCode method
+
+The hashCode method of objects is used when you put/get them into/from a HashTable, HashMap or HashSet.
+
+When inserting an object into a hash you use a key. The hash code of this key is calculated, and used to determine where to store the object internally. When you need to lookup an object in a hash you also use a key. The hash code of this key is calculated and used to determine where to search for the object.
+
+The hash code only points to a certain "area" (or list, bucket etc) internally. Since different key objects could potentially have the same hash code, the hash code itself is no guarantee that the right key is found. The hash then iterates this area (all keys with the same hash code) and uses the key's equals() method to find the right key. Once the right key is found, the object stored for that key is returned.
+
+So, as you can see, a combination of the hashCode() and equals() methods are used when storing and when looking up objects in a hash map/set.
+
+Here are two rules that are good to know about implementing the hashCode() method in your own classes, if the hashtables in the Java Collections API are to work correctly:
+
+* If object1 and object2 are equal according to their equals() method, they must also have the same hash code.
+* If object1 and object2 have the same hash code, they do NOT have to be equal too (ideally they should be).
+
+In shorter words:
+
+* If equal, then same hash codes too.
+* Same hash codes **no guarantee of being equal**.
+
+## Code Assignment
+
+Open project redischool-app.
+
