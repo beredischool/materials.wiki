@@ -3,7 +3,7 @@ This page describe some java basics:
 * Syntax
 * Modifiers
 * Basic Datatypes
-* Objects & Classes 
+* Objects & Classes
 
 # Java Basic Syntax
 When we consider a Java program, it can be defined as a collection of objects that
@@ -54,13 +54,13 @@ be saved as 'MyFirstJavaProgram.java'
 the main() method which is a mandatory part of every Java program.
 
 ## Basic Syntax Assignment
-1. Open redischool-app with Idea (if you don't have it on you PC you can clone it from here: [redischool-app](https://github.com/beredischool/redischool-app))
-* Copy the url to clipboard: https://github.com/beredischool/redischool-app.git
+1. Open intjava-app with Idea (if you don't have it on you PC you can clone it from here: [intjava-app](https://github.com/beredischool/intjava-app))
+* Copy the url to clipboard: https://github.com/beredischool/intjava-app.git
 ![Clone step 1](https://raw.githubusercontent.com/beredischool/materials/master/images/clone_step1.png)
-* Open idea and go to VCS-> Checkout from version control -> Git 
+* Open idea and go to VCS-> Checkout from version control -> Git
 ![Clone step 2](https://raw.githubusercontent.com/beredischool/materials/master/images/clone_step2.png)
 * In the open text box paste the url in Git Repository URL text box and click clone
-![Clone step 3](https://raw.githubusercontent.com/beredischool/materials/master/images/clone_step3.png) 
+![Clone step 3](https://raw.githubusercontent.com/beredischool/materials/master/images/clone_step3.png)
 
 2. Open Main.java class which is located in folder src/main/java/org/redischool/app
 3. Declare a variable of type String called myName inside main method: `String myName = "Aurel";`
@@ -128,7 +128,7 @@ Example of final modifier usage: `final String myName = "Joshua"; `
 private String name;
 private int birthYear;
 ```
-* In person class declare also next methods: **getName**, **setName** and **setBirthYear** with modifier `public` and **getBirthYear** with modifier `protected`: 
+* In person class declare also next methods: **getName**, **setName** and **setBirthYear** with modifier `public` and **getBirthYear** with modifier `protected`:
 ```
     public String getName() {
         return name;
